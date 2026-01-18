@@ -15,3 +15,20 @@ body {
   place-items: center;
   padding: 32px 16px;
 }
+header, main {
+  width: min(920px, 100%);
+}
+
+/* === Title + text === */
+h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 3vw, 3rem);
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0 0 24px;
+  max-width: 62ch;
+  color: rgba(244,245,247,0.85);
+  line-height: 1.6;
+}
